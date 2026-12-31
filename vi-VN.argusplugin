@@ -2,13 +2,13 @@
   "argusPlugin": 1,
   "kind": "language",
   "id": "local.vi-vn",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "name": "Tiếng Việt",
   "authors": [
     "hoangdiep99"
   ],
   "license": "AGPL-3.0-or-later",
-  "catalog": "0.10.0",
+  "catalog": "0.10.1",
   "language": {
     "tag": "vi-VN",
     "fallback": "en-US"
@@ -599,6 +599,31 @@
       "a1874512",
       "Version {version}"
     ],
+    "components.desktop.arrange.auto": [
+      "Tự động",
+      "02862497",
+      "Auto"
+    ],
+    "components.desktop.arrange.lead": [
+      "Một mục dẫn đầu",
+      "5a3d89cb",
+      "One leads"
+    ],
+    "components.desktop.arrange.lines": [
+      "Mỗi mục một dòng",
+      "79121022",
+      "One per line"
+    ],
+    "components.desktop.arrange.side": [
+      "Song song",
+      "a3d7b387",
+      "Side by side"
+    ],
+    "components.desktop.arrange.title": [
+      "Sắp xếp",
+      "5f33ce3f",
+      "Arrangement"
+    ],
     "components.desktop.background.fixed": [
       "Argus đang chạy với cửa sổ không trong suốt nên tùy chọn này không có tác dụng.",
       "31c604e2",
@@ -654,6 +679,11 @@
       "7bd85a79",
       "Value color"
     ],
+    "components.desktop.corner.title": [
+      "Bo góc",
+      "80ed131a",
+      "Rounded corners"
+    ],
     "components.desktop.desc": [
       "Hiển thị các chỉ số đã chọn trong một cửa sổ nhỏ trên màn hình nền. Nhấp đúp để mở Argus hoặc nhấp chuột phải để mở menu.",
       "5038a4f4",
@@ -675,14 +705,24 @@
       "Curve"
     ],
     "components.desktop.graph.desc": [
-      "Nội dung các ô hiển thị cùng giá trị. Thay đổi ở đây áp dụng cho mọi thiết bị; chọn kiểu khác cho từng thiết bị trong Nội dung.",
-      "f9b47ea9",
-      "What tiles show with their values. A change here applies to every device; choose another for a single one under Content."
+      "Nội dung các ô hiển thị cùng giá trị. Thay đổi ở đây áp dụng cho mọi nhóm; nhấp vào một ô trong bản xem trước để chọn kiểu khác cho riêng ô đó.",
+      "b84e12d1",
+      "What tiles show with their values. A change here applies to every group; click a tile in the preview to choose another for it."
     ],
     "components.desktop.graph.none": [
       "Không có",
       "dc937b59",
       "None"
+    ],
+    "components.desktop.graph.ring": [
+      "Vòng tròn",
+      "b3f952e8",
+      "Ring"
+    ],
+    "components.desktop.graph.side": [
+      "Đường cong bên",
+      "dde66e90",
+      "Side curve"
     ],
     "components.desktop.graph.title": [
       "Đồ thị",
@@ -693,6 +733,11 @@
       "Thẻ",
       "a52fcbbc",
       "Cards"
+    ],
+    "components.desktop.grouping.plain": [
+      "Không có",
+      "dc937b59",
+      "None"
     ],
     "components.desktop.grouping.rules": [
       "Đường phân cách",
@@ -705,9 +750,9 @@
       "Color strips"
     ],
     "components.desktop.grouping.title": [
-      "Nhóm",
-      "b3c6e63f",
-      "Grouping"
+      "Kiểu nhóm",
+      "7b4cbd24",
+      "Group look"
     ],
     "components.desktop.layout.panel": [
       "Bảng",
@@ -874,10 +919,75 @@
       "1e5a2dab",
       "{monitor} › {tab}"
     ],
-    "components.editor.back": [
-      "Quay lại",
-      "76900f1b",
-      "Back"
+    "components.editor.card.alone": [
+      "Tách thành nhóm riêng",
+      "3a0e9d7c",
+      "Give it its own group"
+    ],
+    "components.editor.card.asRest": [
+      "Dùng cài đặt của toàn màn hình",
+      "bb0891c6",
+      "Use the setting of the whole monitor"
+    ],
+    "components.editor.card.color": [
+      "Màu sắc",
+      "6b73191a",
+      "Color"
+    ],
+    "components.editor.card.earlier": [
+      "Di chuyển lên trước",
+      "736612d4",
+      "Move earlier"
+    ],
+    "components.editor.card.join": [
+      "Gộp vào nhóm trước",
+      "2bb75d5e",
+      "Join the previous group"
+    ],
+    "components.editor.card.later": [
+      "Di chuyển ra sau",
+      "d6e85608",
+      "Move later"
+    ],
+    "components.editor.card.less": [
+      "Thu gọn",
+      "ae5239ec",
+      "Less"
+    ],
+    "components.editor.card.more": [
+      "Thêm",
+      "d47d7cb0",
+      "More"
+    ],
+    "components.editor.card.name": [
+      "Tên",
+      "dcd1d522",
+      "Name"
+    ],
+    "components.editor.card.own": [
+      "Đặt tại đây",
+      "f22f3ba1",
+      "Set here"
+    ],
+    "components.editor.card.raised": [
+      "Hiển thị ở góc trên",
+      "54631469",
+      "Show in the top corner"
+    ],
+    "components.editor.card.split": [
+      "Tách ra",
+      "786e46e9",
+      "Split up"
+    ],
+    "components.editor.card.unit": [
+      "Hiển thị đơn vị",
+      "30a4fb1c",
+      "Show the unit"
+    ],
+    "components.editor.card.whole": [
+      "Toàn bộ nhóm",
+      "9db28fc0",
+      "Whole group"
     ],
     "components.editor.device.device": [
       "Thiết bị",
@@ -889,25 +999,45 @@
       "52944152",
       "Double"
     ],
-    "components.editor.device.graph": [
-      "Đồ thị",
-      "32ab018f",
-      "Graph"
+    "components.editor.device.hidden": [
+      "Không hiển thị",
+      "a08f0f94",
+      "Not shown"
     ],
     "components.editor.device.names": [
       "Tên",
       "c3b29e6e",
       "Names"
     ],
-    "components.editor.device.readings": [
-      "Chỉ số",
-      "f3a97d44",
-      "Readings"
-    ],
     "components.editor.device.single": [
       "Chuẩn",
       "ef669154",
       "Standard"
+    ],
+    "components.editor.drag.alone": [
+      "Nhóm riêng",
+      "97a284d5",
+      "Its own group"
+    ],
+    "components.editor.drag.into": [
+      "Thêm vào “{name}”",
+      "7943a3a3",
+      "Add to “{name}”"
+    ],
+    "components.editor.drag.move": [
+      "Di chuyển vào đây",
+      "56f12477",
+      "Move here"
+    ],
+    "components.editor.drag.off": [
+      "Thả ra để xóa",
+      "d53c7064",
+      "Release to remove"
+    ],
+    "components.editor.drag.where": [
+      "Kéo vào cạnh một chỉ số hoặc giữa các nhóm",
+      "905ba0d3",
+      "Drag beside a reading or between groups"
     ],
     "components.editor.edit": [
       "Chỉnh sửa…",
@@ -919,15 +1049,115 @@
       "d8a62034",
       "No devices are shown. Add one below."
     ],
+    "components.editor.group.add": [
+      "Thêm chỉ số",
+      "d5cbb170",
+      "Add a reading"
+    ],
+    "components.editor.group.by.device": [
+      "Theo thiết bị",
+      "eca7b9db",
+      "By device"
+    ],
+    "components.editor.group.by.use": [
+      "Theo công dụng",
+      "71bef601",
+      "By use"
+    ],
+    "components.editor.group.count.other": [
+      "Chỉ số: {count}",
+      "ae4da23e",
+      "Readings: {count}"
+    ],
+    "components.editor.group.new": [
+      "Kéo vào đây để tạo nhóm riêng",
+      "6922803f",
+      "Drag here for a group of its own"
+    ],
+    "components.editor.group.note": [
+      "Các chỉ số trong cùng một khung sẽ đi cùng nhau. Kéo để sắp xếp lại.",
+      "6f4d9cf4",
+      "Readings in one box stand together. Drag to rearrange."
+    ],
+    "components.editor.group.summary.other": [
+      "Nhóm: {groups}, chỉ số: {count}",
+      "721a512b",
+      "Groups: {groups}, readings: {count}"
+    ],
+    "components.editor.group.unshown": [
+      "Đang ẩn: nhấp để thêm hoặc kéo lên trên",
+      "dd2cc104",
+      "Not shown: click to add, or drag it up"
+    ],
+    "components.editor.hints.done": [
+      "Đã hiểu",
+      "5ad3dbd1",
+      "Got it"
+    ],
+    "components.editor.hints.gap.text": [
+      "Giữ giữa hai nhóm và kéo: khoảng cách giữa tất cả các nhóm sẽ thay đổi cùng lúc.",
+      "9139ba00",
+      "Hold between two groups and drag: the space between all of them changes together."
+    ],
+    "components.editor.hints.gap.title": [
+      "Kéo khoảng trống để đổi giãn cách",
+      "405d2f88",
+      "Drag a gap to change the spacing"
+    ],
+    "components.editor.hints.group.text": [
+      "Giữ tay nắm của nhóm hoặc phần trống để kéo cả nhóm. Kéo một chỉ số vào nhóm khác, hoặc kéo ra ngoài để tách riêng.",
+      "de7f219a",
+      "Hold a group’s handle or its empty part to drag all of it. Drag one reading into another group, or out into its own."
+    ],
+    "components.editor.hints.group.title": [
+      "Kéo để sắp xếp lại và nhóm",
+      "6de635dd",
+      "Drag to rearrange and group"
+    ],
+    "components.editor.hints.more.text": [
+      "Nhấp vào tab để chuyển. Mỗi trang giữ nguyên như bạn đã để. Di chuột lên tab để xem nội dung đã đặt ở đó.",
+      "58a3476e",
+      "Click a tab to switch. Each page stays as you left it. Rest the pointer on a tab to see what is set there."
+    ],
+    "components.editor.hints.more.title": [
+      "Phần còn lại ở đây",
+      "62387169",
+      "The rest is here"
+    ],
+    "components.editor.hints.next": [
+      "Tiếp theo",
+      "1ff57a29",
+      "Next"
+    ],
+    "components.editor.hints.reading.text": [
+      "Một thẻ sẽ mở bên cạnh để bạn đổi tên, di chuyển hoặc xóa chỉ số.",
+      "ce9e6515",
+      "A card opens beside it where you can rename it, move it or remove it."
+    ],
+    "components.editor.hints.reading.title": [
+      "Nhấp vào chỉ số để thay đổi",
+      "1b74e8d0",
+      "Click a reading to change it"
+    ],
+    "components.editor.hints.skip": [
+      "Bỏ qua",
+      "28d03596",
+      "Skip"
+    ],
+    "components.editor.hints.step.other": [
+      "{at} / {count}",
+      "7ed0b920",
+      "{at} / {count}"
+    ],
+    "components.editor.hints.title": [
+      "Mẹo",
+      "3838a4d8",
+      "Tips"
+    ],
     "components.editor.look.colors": [
       "Màu sắc và độ mờ",
       "89a7bcf3",
       "Color and opacity"
-    ],
-    "components.editor.look.layout": [
-      "Bố cục",
-      "a5119091",
-      "Layout"
     ],
     "components.editor.look.size": [
       "Kích thước",
@@ -949,6 +1179,41 @@
       "ea1d0f03",
       "Open in editor"
     ],
+    "components.editor.own.drop": [
+      "Xóa “{name}”",
+      "9dfb093e",
+      "Delete “{name}”"
+    ],
+    "components.editor.own.full": [
+      "Không thể lưu quá {most} kiểu",
+      "da0db4a2",
+      "No room for more than {most}"
+    ],
+    "components.editor.own.keep": [
+      "Lưu thành kiểu của tôi",
+      "ec4ccc91",
+      "Save as my style"
+    ],
+    "components.editor.own.made": [
+      "Đã chỉnh sửa từ kiểu mặc định",
+      "c8625cb9",
+      "Changed from the style as it comes"
+    ],
+    "components.editor.own.name": [
+      "Kiểu của tôi {number}",
+      "97e8655d",
+      "My style {number}"
+    ],
+    "components.editor.own.plain": [
+      "Khôi phục mặc định",
+      "19d66a23",
+      "Restore default"
+    ],
+    "components.editor.own.title": [
+      "Kiểu của tôi",
+      "5a51acaa",
+      "My styles"
+    ],
     "components.editor.place.adjust": [
       "Điều chỉnh vị trí",
       "9a557679",
@@ -964,10 +1229,120 @@
       "630ef00b",
       "Side"
     ],
+    "components.editor.redo": [
+      "Làm lại",
+      "74273989",
+      "Redo"
+    ],
     "components.editor.remove": [
       "Xóa",
       "c3812fc4",
       "Remove"
+    ],
+    "components.editor.said.dropped": [
+      "Đã xóa “{name}”",
+      "0c82d7f9",
+      "Deleted “{name}”"
+    ],
+    "components.editor.said.grouped": [
+      "Đã nhóm lại",
+      "1e6f6ce0",
+      "Regrouped"
+    ],
+    "components.editor.said.joined": [
+      "Đã gộp vào nhóm trước",
+      "e438ba63",
+      "Joined to the previous group"
+    ],
+    "components.editor.said.kept": [
+      "Đã lưu thành “{name}”",
+      "8d8c925e",
+      "Saved as “{name}”"
+    ],
+    "components.editor.said.look": [
+      "Đang dùng “{name}”",
+      "298d2bb8",
+      "Now in “{name}”"
+    ],
+    "components.editor.said.parted": [
+      "Đã tách nhóm",
+      "90be961b",
+      "Separated"
+    ],
+    "components.editor.said.plain": [
+      "Đã khôi phục kiểu về mặc định",
+      "c5dcff46",
+      "The style is back as it comes"
+    ],
+    "components.editor.said.removed": [
+      "Đã xóa “{name}”",
+      "cc02b506",
+      "Removed “{name}”"
+    ],
+    "components.editor.said.set": [
+      "Đang hiển thị “{name}”",
+      "7b97b7ce",
+      "Now showing “{name}”"
+    ],
+    "components.editor.set.daily": [
+      "Hằng ngày",
+      "d01872ef",
+      "Everyday"
+    ],
+    "components.editor.set.everything": [
+      "Tất cả",
+      "75304cf7",
+      "Everything"
+    ],
+    "components.editor.set.gaming": [
+      "Chơi game",
+      "0fadfa22",
+      "Gaming"
+    ],
+    "components.editor.set.network": [
+      "Mạng",
+      "1744b964",
+      "Network"
+    ],
+    "components.editor.set.temperatures": [
+      "Nhiệt độ",
+      "5fd8784b",
+      "Temperatures"
+    ],
+    "components.editor.set.title": [
+      "Mẫu sẵn",
+      "954f93fe",
+      "Presets"
+    ],
+    "components.editor.sheet.home": [
+      "Cài đặt chung",
+      "9a5e8aed",
+      "Common settings"
+    ],
+    "components.editor.sheet.order": [
+      "Thứ tự và nhóm",
+      "3697d015",
+      "Order and groups"
+    ],
+    "components.editor.sheet.place": [
+      "Vị trí",
+      "6d031af1",
+      "Position"
+    ],
+    "components.editor.sheet.shape": [
+      "Hình dạng",
+      "e0e49270",
+      "Shape"
+    ],
+    "components.editor.sheet.text": [
+      "Chữ và màu sắc",
+      "05086172",
+      "Text and color"
+    ],
+    "components.editor.sheet.window": [
+      "Cửa sổ",
+      "19734a1b",
+      "Window"
     ],
     "components.editor.show": [
       "Hiển thị",
@@ -989,10 +1364,20 @@
       "74cdbe70",
       "Actual size"
     ],
+    "components.editor.stage.click": [
+      "Nhấp để đổi, kéo để di chuyển",
+      "fc6d2213",
+      "Click to change, drag to move"
+    ],
     "components.editor.stage.day": [
       "Nền sáng",
       "fa74b4ee",
       "Light background"
+    ],
+    "components.editor.stage.gap": [
+      "Giữa các nhóm: {width} px",
+      "c314b03e",
+      "Between groups: {width} px"
     ],
     "components.editor.stage.night": [
       "Nền tối",
@@ -1019,26 +1404,6 @@
       "17576c3b",
       "Zoom {zoom}%"
     ],
-    "components.editor.tab.content": [
-      "Nội dung",
-      "47bd2907",
-      "Content"
-    ],
-    "components.editor.tab.look": [
-      "Giao diện",
-      "3907fa7f",
-      "Appearance"
-    ],
-    "components.editor.tab.place": [
-      "Vị trí",
-      "6d031af1",
-      "Position"
-    ],
-    "components.editor.tab.window": [
-      "Cửa sổ",
-      "19734a1b",
-      "Window"
-    ],
     "components.editor.title.desktop": [
       "Chỉnh sửa màn hình nền",
       "a7af3d80",
@@ -1048,6 +1413,71 @@
       "Chỉnh sửa màn hình thanh tác vụ",
       "b3286c56",
       "Edit taskbar monitor"
+    ],
+    "components.editor.tone.amber": [
+      "Hổ phách",
+      "a5cccbce",
+      "Amber"
+    ],
+    "components.editor.tone.any": [
+      "Màu khác",
+      "a2f28858",
+      "Another color"
+    ],
+    "components.editor.tone.blue": [
+      "Xanh dương",
+      "ec7d56a0",
+      "Blue"
+    ],
+    "components.editor.tone.cyan": [
+      "Xanh lơ",
+      "e95bb222",
+      "Cyan"
+    ],
+    "components.editor.tone.green": [
+      "Xanh lục",
+      "d486dfbd",
+      "Green"
+    ],
+    "components.editor.tone.pink": [
+      "Hồng",
+      "bd38ed77",
+      "Pink"
+    ],
+    "components.editor.tone.usual": [
+      "Màu thiết bị",
+      "9af4072c",
+      "Device color"
+    ],
+    "components.editor.tone.violet": [
+      "Tím",
+      "2a364288",
+      "Violet"
+    ],
+    "components.editor.undo": [
+      "Hoàn tác",
+      "a8283ade",
+      "Undo"
+    ],
+    "components.group.load": [
+      "Tải",
+      "8a6bdb6b",
+      "Load"
+    ],
+    "components.group.other": [
+      "Khác",
+      "f97e9da0",
+      "Other"
+    ],
+    "components.group.rates": [
+      "Tốc độ",
+      "54dd2169",
+      "Rates"
+    ],
+    "components.group.two": [
+      "{one} và {two}",
+      "11003271",
+      "{one} and {two}"
     ],
     "components.metric.battery.name": [
       "Pin",
@@ -1669,6 +2099,131 @@
       "475afe40",
       "System tray"
     ],
+    "components.spacing.adjusted.other": [
+      "Đã điều chỉnh: {count}",
+      "f374faca",
+      "Adjusted: {count}"
+    ],
+    "components.spacing.align.auto": [
+      "Tự động",
+      "02862497",
+      "Auto"
+    ],
+    "components.spacing.align.center": [
+      "Giữa",
+      "d9460674",
+      "Center"
+    ],
+    "components.spacing.align.left": [
+      "Trái",
+      "58eb9032",
+      "Left"
+    ],
+    "components.spacing.align.right": [
+      "Phải",
+      "883361d5",
+      "Right"
+    ],
+    "components.spacing.align.title": [
+      "Căn chỉnh",
+      "9d597870",
+      "Alignment"
+    ],
+    "components.spacing.compact": [
+      "Gọn",
+      "99452646",
+      "Compact"
+    ],
+    "components.spacing.desc": [
+      "Chọn một mức cũng sẽ đặt lại các khoảng trống bạn đã chỉnh riêng.",
+      "8ed52c8f",
+      "Choosing one also resets the gaps you adjusted individually."
+    ],
+    "components.spacing.each": [
+      "Khoảng cách riêng",
+      "51039e21",
+      "Individual gaps"
+    ],
+    "components.spacing.edge": [
+      "Mép ngoài",
+      "658b158a",
+      "Edges"
+    ],
+    "components.spacing.ends": [
+      "Hai đầu",
+      "b9d75c89",
+      "Both ends"
+    ],
+    "components.spacing.groups": [
+      "Giữa các nhóm",
+      "8200a39a",
+      "Between groups"
+    ],
+    "components.spacing.inside": [
+      "Bên trong thẻ",
+      "7aff12cc",
+      "Inside cards"
+    ],
+    "components.spacing.loose": [
+      "Rộng",
+      "384bf8e8",
+      "Loose"
+    ],
+    "components.spacing.name": [
+      "Tên tới giá trị",
+      "1f75fdfc",
+      "Name to value"
+    ],
+    "components.spacing.overall": [
+      "Tổng thể",
+      "715b1458",
+      "Overall"
+    ],
+    "components.spacing.rows": [
+      "Giữa các hàng",
+      "f17c63b3",
+      "Between rows"
+    ],
+    "components.spacing.separator.dot": [
+      "Chấm",
+      "599079bc",
+      "Dot"
+    ],
+    "components.spacing.separator.line": [
+      "Đường kẻ",
+      "d7852cd0",
+      "Line"
+    ],
+    "components.spacing.separator.none": [
+      "Không có",
+      "dc937b59",
+      "None"
+    ],
+    "components.spacing.separator.title": [
+      "Dấu phân cách",
+      "be237eda",
+      "Separator"
+    ],
+    "components.spacing.standard": [
+      "Chuẩn",
+      "ef669154",
+      "Standard"
+    ],
+    "components.spacing.title": [
+      "Giãn cách",
+      "62a822a5",
+      "Spacing"
+    ],
+    "components.spacing.unit": [
+      "Giá trị tới đơn vị",
+      "1bc77ae7",
+      "Value to unit"
+    ],
+    "components.spacing.within": [
+      "Giữa các chỉ số",
+      "63c111e6",
+      "Between readings"
+    ],
     "components.taskbar.adjust.done": [
       "Xong",
       "11a6767d",
@@ -1738,11 +2293,6 @@
       "Có màu",
       "71456594",
       "Colored"
-    ],
-    "components.taskbar.compactLayout": [
-      "Bố cục gọn",
-      "3fbea850",
-      "Compact layout"
     ],
     "components.taskbar.cut.hint": [
       "Nhấp chuột phải để sắp xếp lại hoặc xóa chỉ số",
@@ -2000,9 +2550,14 @@
       "Auto"
     ],
     "components.taskbar.format.decimals.desc": [
-      "Số chữ số thập phân của phần trăm, nhiệt độ và tốc độ; Tự động khớp với màn hình nền.",
-      "232cc3c8",
-      "Decimal places of percents, temperatures and rates; Auto matches the desktop monitor."
+      "Số chữ số thập phân của phần trăm, nhiệt độ và tốc độ; Tự động theo đơn vị.",
+      "6184c186",
+      "Decimal places of percents, temperatures and rates; Auto follows the unit."
+    ],
+    "components.taskbar.format.decimals.even": [
+      "Đều nhau",
+      "8c29bf34",
+      "Even"
     ],
     "components.taskbar.format.decimals.none": [
       "0",
@@ -2018,6 +2573,16 @@
       "Chữ số thập phân",
       "74672912",
       "Decimals"
+    ],
+    "components.taskbar.format.even.desc": [
+      "Tốc độ hiển thị ba chữ số để độ rộng luôn tương đối đều",
+      "b23b0ce9",
+      "Rates with three figures, so that they stay about as wide"
+    ],
+    "components.taskbar.format.even.title": [
+      "Đều nhau",
+      "8c29bf34",
+      "Even"
     ],
     "components.taskbar.format.megabytes.auto": [
       "Tự động",
@@ -2050,9 +2615,9 @@
       "Percent sign"
     ],
     "components.taskbar.format.standard.desc": [
-      "Giống trên màn hình nền",
-      "6db81779",
-      "As on the desktop monitor"
+      "Đủ chữ số thập phân theo từng đơn vị",
+      "18716da1",
+      "As many decimals as the unit calls for"
     ],
     "components.taskbar.format.standard.title": [
       "Chuẩn",
@@ -2078,6 +2643,11 @@
       "Tốc độ rút gọn",
       "774f177b",
       "Brief rates"
+    ],
+    "components.taskbar.format.summary.even": [
+      "ba chữ số",
+      "13b924a3",
+      "three figures"
     ],
     "components.taskbar.format.summary.megabytes": [
       "Ít nhất {unit}",
@@ -2233,6 +2803,26 @@
       "Cạnh khay hệ thống",
       "4268d005",
       "Next to tray"
+    ],
+    "components.taskbar.plate.capsule": [
+      "Viên nang",
+      "51ee757a",
+      "Capsule"
+    ],
+    "components.taskbar.plate.card": [
+      "Thẻ",
+      "be3702e3",
+      "Card"
+    ],
+    "components.taskbar.plate.none": [
+      "Không có",
+      "dc937b59",
+      "None"
+    ],
+    "components.taskbar.plate.title": [
+      "Nền",
+      "ea2b8a87",
+      "Background"
     ],
     "components.taskbar.rows.one": [
       "Một hàng",
@@ -2505,9 +3095,9 @@
       "Metric to show"
     ],
     "components.tray.moved.desc": [
-      "Biểu tượng khay, bảng nhanh, hành động khi đóng cửa sổ và tốc độ làm mới trong khay.",
-      "5b92d52b",
-      "The tray icon, the quick panel, what closing the window does and the refresh rate in the tray."
+      "Biểu tượng khay, bảng nhanh, hành động khi đóng cửa sổ, trang mở lại và tốc độ làm mới trong khay.",
+      "3f55f667",
+      "Tray icon, quick panel, what happens on close, which page reopens and the refresh rate in the tray."
     ],
     "components.tray.moved.open": [
       "Mở Thành phần",
@@ -5289,15 +5879,35 @@
       "cbda33b9",
       "AVCC"
     ],
+    "performance.cpu.boardMetrics.avsbVolts": [
+      "AVSB",
+      "8429ff03",
+      "AVSB"
+    ],
     "performance.cpu.boardMetrics.batteryVolts": [
       "Pin CMOS",
       "d882676d",
       "CMOS battery"
     ],
+    "performance.cpu.boardMetrics.chipsetBCelsius": [
+      "Nhiệt độ Chipset B",
+      "25a5ef5c",
+      "Chipset B temperature"
+    ],
     "performance.cpu.boardMetrics.chipsetCelsius": [
       "Nhiệt độ chipset",
       "80177164",
       "Chipset temperature"
+    ],
+    "performance.cpu.boardMetrics.cpuSocketCelsius": [
+      "Nhiệt độ socket CPU",
+      "ea4f4bcd",
+      "CPU socket temperature"
+    ],
+    "performance.cpu.boardMetrics.dramVolts": [
+      "DRAM",
+      "3cb6b462",
+      "DRAM"
     ],
     "performance.cpu.boardMetrics.motherboardCelsius": [
       "Nhiệt độ bo mạch chủ",
@@ -5319,10 +5929,40 @@
       "b9c50eb1",
       "+5 V"
     ],
+    "performance.cpu.boardMetrics.probe1Celsius": [
+      "Đầu dò nhiệt độ 1",
+      "bfed25db",
+      "Temperature probe 1"
+    ],
+    "performance.cpu.boardMetrics.probe2Celsius": [
+      "Đầu dò nhiệt độ 2",
+      "2610ca1a",
+      "Temperature probe 2"
+    ],
+    "performance.cpu.boardMetrics.probe3Celsius": [
+      "Đầu dò nhiệt độ 3",
+      "f53f4561",
+      "Temperature probe 3"
+    ],
+    "performance.cpu.boardMetrics.socVolts": [
+      "CPU SoC",
+      "cbcaf5c1",
+      "CPU SoC"
+    ],
     "performance.cpu.boardMetrics.standby3v3Volts": [
       "+3.3 V chờ",
       "f1cec58c",
       "+3.3 V standby"
+    ],
+    "performance.cpu.boardMetrics.vcoreVolts": [
+      "Vcore",
+      "09c51cef",
+      "Vcore"
+    ],
+    "performance.cpu.boardMetrics.vddioVolts": [
+      "CPU VDDIO",
+      "d61ae742",
+      "CPU VDDIO"
     ],
     "performance.cpu.boardMetrics.vrmCelsius": [
       "Nhiệt độ VRM",
@@ -6429,6 +7069,16 @@
       "f7069283",
       "Airflow temperature"
     ],
+    "performance.disk.ata.avgErase": [
+      "Số chu kỳ xóa trung bình",
+      "10263ca6",
+      "Average erase cycles"
+    ],
+    "performance.disk.ata.badBlocks": [
+      "Tổng số khối hỏng",
+      "7f8958c3",
+      "Total bad blocks"
+    ],
     "performance.disk.ata.crc": [
       "Lỗi CRC giao diện",
       "45017437",
@@ -6438,6 +7088,11 @@
       "Lỗi đầu cuối",
       "a516fb45",
       "End-to-end errors"
+    ],
+    "performance.disk.ata.eraseFails": [
+      "Lỗi xóa",
+      "1770a53d",
+      "Erase failures"
     ],
     "performance.disk.ata.lifeIndicator": [
       "Chỉ báo tuổi thọ",
@@ -6449,6 +7104,26 @@
       "c235095c",
       "Load cycle count"
     ],
+    "performance.disk.ata.maxErase": [
+      "Số chu kỳ xóa tối đa",
+      "c27414da",
+      "Maximum erase cycles"
+    ],
+    "performance.disk.ata.minBadPerDie": [
+      "Số khối hỏng tối thiểu mỗi die",
+      "c072f206",
+      "Min. bad blocks per die"
+    ],
+    "performance.disk.ata.minErase": [
+      "Số chu kỳ xóa tối thiểu",
+      "b07d2850",
+      "Minimum erase cycles"
+    ],
+    "performance.disk.ata.nandWrites": [
+      "Lượt ghi NAND",
+      "bb2ccb98",
+      "NAND writes"
+    ],
     "performance.disk.ata.offlineUncorrectable": [
       "Sector không thể sửa ngoại tuyến",
       "ad263415",
@@ -6459,6 +7134,11 @@
       "a7f6dbed",
       "Pending sectors"
     ],
+    "performance.disk.ata.phyErrors": [
+      "Lỗi SATA PHY",
+      "23156347",
+      "SATA PHY errors"
+    ],
     "performance.disk.ata.powerCycles": [
       "Số chu kỳ bật nguồn",
       "a95049e5",
@@ -6468,6 +7148,11 @@
       "Bộ đếm bật nguồn",
       "e46d6545",
       "Power-on counter"
+    ],
+    "performance.disk.ata.programFails": [
+      "Lỗi ghi",
+      "f3e17d21",
+      "Program failures"
     ],
     "performance.disk.ata.readErrors": [
       "Tỷ lệ lỗi đọc",
@@ -6519,10 +7204,20 @@
       "b958ce8b",
       "Temperature"
     ],
+    "performance.disk.ata.throttling": [
+      "Giảm xung do nhiệt",
+      "f62a592e",
+      "Thermal throttling"
+    ],
     "performance.disk.ata.timeout": [
       "Hết thời gian chờ lệnh",
       "3f8936ce",
       "Command timeouts"
+    ],
+    "performance.disk.ata.totalErase": [
+      "Tổng số chu kỳ ghi/xóa",
+      "ed5e6dae",
+      "Total write/erase cycles"
     ],
     "performance.disk.ata.uncorrectable": [
       "Lỗi không thể sửa được báo cáo",
@@ -6533,6 +7228,11 @@
       "Thuộc tính nhà cung cấp",
       "1bb6f4c2",
       "Vendor attribute"
+    ],
+    "performance.disk.ata.wearBc": [
+      "Tỷ lệ ghi/xóa (BC)",
+      "0241feaf",
+      "Write/erase ratio (BC)"
     ],
     "performance.disk.attribute.availableSpare": [
       "Dự phòng khả dụng",
@@ -6878,6 +7578,11 @@
       "Thời gian bật nguồn",
       "b060e870",
       "Power-on time"
+    ],
+    "performance.disk.ramDisk": [
+      "Đĩa RAM",
+      "f9282f9d",
+      "RAM disk"
     ],
     "performance.disk.rawDecimal": [
       "Thập phân",
@@ -12315,9 +13020,9 @@
       "Open default page"
     ],
     "settings.startup.trayPage.desc": [
-      "Áp dụng khi mở lại qua khay hệ thống hoặc phím tắt.",
-      "c1f4e07d",
-      "Applies when reopening through the tray or a shortcut."
+      "Áp dụng khi biểu tượng khay, màn hình thanh tác vụ hoặc phím tắt mở lại cửa sổ đang ẩn. Khôi phục cửa sổ đang thu nhỏ sẽ giữ nguyên trang hiện tại.",
+      "fdcce57e",
+      "Applies when the tray icon, taskbar monitor or keyboard shortcut reopens a hidden window. Restoring a minimized window keeps the current page."
     ],
     "settings.startup.trayPage.title": [
       "Mở lại từ khay hệ thống",

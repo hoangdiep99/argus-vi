@@ -1,6 +1,6 @@
 ﻿# Argus Vietnamese Language Plugin (i-VN)
 
-Community Vietnamese (i-VN) language plugin for [Argus](https://github.com/Ray-lea/Argus) (0.10.0).
+Community Vietnamese (i-VN) language plugin for [Argus](https://github.com/Ray-lea/Argus) (0.10.1).
 
 ## Installation
 
