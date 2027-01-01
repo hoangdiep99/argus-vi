@@ -5,7 +5,8 @@
   "version": "0.10.1",
   "name": "Tiếng Việt",
   "authors": [
-    "hoangdiep99"
+    "hoangdiep99",
+    "Billy"
   ],
   "license": "AGPL-3.0-or-later",
   "catalog": "0.10.1",
@@ -785,7 +786,7 @@
       "Gauges panel"
     ],
     "components.desktop.menu.hide": [
-      "Tắt màn hình nền",
+      "Tắt bảng theo dõi màn hình",
       "839cc600",
       "Turn off desktop monitor"
     ],
@@ -815,7 +816,7 @@
       "Open Argus"
     ],
     "components.desktop.menu.settings": [
-      "Chỉnh sửa màn hình nền…",
+      "Chỉnh sửa bảng theo dõi màn hình…",
       "6cbfcc88",
       "Edit desktop monitor…"
     ],
@@ -875,7 +876,7 @@
       "Style"
     ],
     "components.desktop.title": [
-      "Màn hình nền",
+      "Bảng theo dõi màn hình",
       "882e1a2a",
       "Desktop monitor"
     ],
@@ -1405,12 +1406,12 @@
       "Zoom {zoom}%"
     ],
     "components.editor.title.desktop": [
-      "Chỉnh sửa màn hình nền",
+      "Chỉnh sửa bảng theo dõi màn hình",
       "a7af3d80",
       "Edit desktop monitor"
     ],
     "components.editor.title.taskbar": [
-      "Chỉnh sửa màn hình thanh tác vụ",
+      "Chỉnh sửa bảng theo dõi thanh tác vụ",
       "b3286c56",
       "Edit taskbar monitor"
     ],
@@ -2775,12 +2776,12 @@
       "Adjust position"
     ],
     "components.taskbar.panel.hide": [
-      "Tắt màn hình thanh tác vụ",
+      "Tắt bảng theo dõi thanh tác vụ",
       "064d47a3",
       "Turn off taskbar monitor"
     ],
     "components.taskbar.panel.settings": [
-      "Chỉnh sửa màn hình thanh tác vụ…",
+      "Chỉnh sửa bảng theo dõi thanh tác vụ…",
       "bc1e57f9",
       "Edit taskbar monitor…"
     ],
@@ -2890,7 +2891,7 @@
       "Style"
     ],
     "components.taskbar.title": [
-      "Màn hình thanh tác vụ",
+      "Bảng theo dõi thanh tác vụ",
       "44f94f39",
       "Taskbar monitor"
     ],
@@ -12595,7 +12596,7 @@
       "Language and appearance"
     ],
     "settings.sections.motion": [
-      "Hoạt ảnh",
+      "Hiệu ứng chuyển động",
       "7f7c3306",
       "Animations"
     ],
